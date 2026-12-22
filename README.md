@@ -9,7 +9,7 @@ All functionality runs locally in a single self-contained browser app on Linux, 
 ### 1. Hardware Memory Map & Bank Order Toggle (`GREEN` / `RED`)
 The banks are displayed as **8 slots**:
 - **Slot 1 (`SINE LUT`):** Read-only 2048-point firmware sine index driver used to scan the active transfer table.
-- **Slots 2–8 (`ROM Banks`):** Seven editable transfer tables and output visualizer for either greem or red banks.
+- **Slots 2–8 (`TRANSFER TABLES`):** Seven editable transfer tables and output visualizer for either greem or red banks.
 
 Use the **GREEN / RED** toggle in the top header to switch the UI slot order between the two hardware bank permutations without losing edits or corrupting physical ROM addresses:
 
