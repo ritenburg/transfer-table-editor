@@ -1,4 +1,4 @@
-# Transfer Table Editor Device — v2.12a rc1
+# Transfer Table Editor — v2.12a rc1
 
 A standalone, browser-based transfer table visualizer, editor, live audio auditioner, and bit-exact HEX patcher designed for 259e firmware transfer table hex files (e.g. 259e_tables2.hex).
 
