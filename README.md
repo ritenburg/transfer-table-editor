@@ -1,6 +1,6 @@
 # Transfer Table Editor Device — v2.12a rc1
 
-A standalone, browser-based transfer table visualizer, editor, live audio auditioner, and bit-exact Intel HEX patcher designed for 259e firmware transfer table hex files (e.g. 259e_tables2.hex).
+A standalone, browser-based transfer table visualizer, editor, live audio auditioner, and bit-exact HEX patcher designed for 259e firmware transfer table hex files (e.g. 259e_tables2.hex).
 
 All functionality runs locally in a single self-contained browser app on Linux, Mac, and Windows with no build step or backend required.
 
