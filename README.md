@@ -9,11 +9,11 @@ All functionality runs locally in a single self-contained browser app on Linux, 
 ### 1. Hardware Memory Map & Bank Order Toggle (`GREEN` / `RED`)
 The banks are displayed as **8 slots**:
 - **Slot 1 (`SINE LUT`):** Read-only 2048-point firmware sine index driver used to scan the active transfer table.
-- **Slots 2–8 (`TRANSFER TABLES`):** Seven editable transfer tables and output visualizer for either greem or red banks.
+- **Slots 2–8 (`TRANSFER TABLES`):** Seven editable transfer tables and output visualizer for either green or red banks.
 
-Use the **GREEN / RED** toggle in the top header to switch the UI slot order between the two hardware bank permutations without losing edits or corrupting physical ROM addresses:
+Use the **GREEN / RED** toggle in the top header to switch the UI slot order between the two hardware bank permutations without losing edits or corrupting physical MCU addresses:
 
-When switching modes, the app re-indexes your in-memory transfer tables by physical MCU address so the right data stays tied to the right address on export.
+When switching modes, the app re-indexes your in-memory transfer tables by physical MCU address so the right data stays tied to the right address on export. NOTE: when loading HEX files COMMON+BANK2 is the red table and COMMON+BANK3 is the green table.
 
 ### 2. Transport, Audition & Global Controls
 - **Audition (`AUDITION` / Stop):** Plays the currently selected table that emulates the warp center-out LUT scan. You can also trigger/stop any individual slot directly from its `▶` button in the left sidebar or the dot indicator in the device header.
