@@ -13,7 +13,9 @@ The banks are displayed as **8 slots**:
 
 Use the **GREEN / RED** toggle in the top header to switch the UI slot order between the two hardware bank permutations without losing edits or corrupting physical MCU addresses:
 
-When switching modes, the app re-indexes your in-memory transfer tables by physical MCU address so the right data stays tied to the right address on export. NOTE: when loading HEX files COMMON+BANK2 is the red table and COMMON+BANK3 is the green table.
+When switching modes, the app re-indexes your in-memory transfer tables by physical MCU address so the right data stays tied to the right address on export.
+
+NOTE: when writing HEX files to a 259e, COMMON+BANK2 is the red table and COMMON+BANK3 is the green table.
 
 ### 2. Transport, Audition & Global Controls
 - **Audition (`AUDITION` / Stop):** Plays the currently selected table that emulates the warp center-out LUT scan. You can also trigger/stop any individual slot directly from its `▶` button in the left sidebar or the dot indicator in the device header.
